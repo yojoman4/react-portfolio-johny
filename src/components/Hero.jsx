@@ -31,7 +31,7 @@ const Hero = () => {
               animate="visible"
               className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-3xl tracking-tight text-transparent"
             >
-            IT Officer | Frontend Developer
+              IT Officer | Frontend Developer
             </motion.span>
             <motion.p
               variants={container(1)}
@@ -49,7 +49,7 @@ const Hero = () => {
               initial={{ x: 100, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 1, delay: 1.2 }}
-              className="w-128 h-128 pb-4 my-20 rounded" // Fixed className syntax
+              className="w-128 h-128 pb-4 my-20 rounded"
               src={profilePic}
               alt="Yohannes Tarekegn"
             />
