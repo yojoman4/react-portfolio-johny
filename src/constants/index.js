@@ -1,77 +1,106 @@
 import project1 from "../assets/projects/project-1.jpg";
 import project2 from "../assets/projects/project-2.jpg";
 import project3 from "../assets/projects/project-3.jpg";
-import project4 from "../assets/projects/project-4.jpg";
 
-export const HERO_CONTENT = "I'm Yohannes Tarekegn, a passionate MERN Stack Developer with a keen eye for crafting dynamic and innovative web applications. I specialize in building full-stack solutions that merge intuitive user experiences with efficient backend systems. From React-driven interfaces to scalable Node.js APIs, I strive to deliver projects that combine both creativity and technical prowess.";
+export const HERO_CONTENT =
+  "I'm Yohannes Tarekegn, an IT Officer with a Bachelor's degree in Information Technology. I keep daily IT operations running, from computers, networks and printers to CCTV systems, and I build modern web applications with React, TypeScript and Node.js. I also have training in cybersecurity fundamentals.";
 
-export const ABOUT_TEXT = `Hello! I’m Yohannes Tarekegn, a passionate MERN stack developer and recent IT graduate from Jimma University. I thrive on turning ideas into reality through innovative web solutions. With a strong foundation in JavaScript, React, Node.js, and MongoDB, I create dynamic and engaging user experiences.
+export const ABOUT_TEXT =
+  "I'm an IT professional based in Addis Ababa and a 2024 Information Technology graduate of Jimma University. I currently work as an IT Officer at DMC Real Estate, where I troubleshoot computers, maintain LAN and Wi-Fi networks, configure routers and switches, and support printers and CCTV systems. Alongside IT support, I build responsive web apps with React, Next.js, TypeScript and Node.js, and I completed a four-month cybersecurity fundamentals training covering network security, threat analysis and the OWASP Top 10. I'm open to remote and Addis Ababa-based roles in IT support, systems and networking, and frontend development.";
 
-My journey in tech began with a curiosity about how things work, leading me to explore various programming languages and frameworks. I enjoy tackling challenges and continuously seek opportunities to expand my knowledge and skills.
-
-In addition to web development, I have a keen interest in digital marketing, blending technical expertise with creative strategies to reach and engage audiences effectively.
-
-When I'm not coding, you'll find me exploring the latest tech trends, collaborating on exciting projects, or sharing insights with fellow tech enthusiasts.
-
-I’m always eager to connect and collaborate, so feel free to reach out!.`;
 export const EXPERIENCES = [
   {
-    year: "2024 - Present",
-    role: "MERN Stack Developer",
-    company: "Freelance",
-    description: `Developed dynamic and responsive web applications using React.js, Node.js, and MongoDB. Built and integrated RESTful APIs to enhance functionality. Collaborated with clients to define project scope and deliver creative, user-friendly solutions.`,
-    technologies: ["JavaScript", "React.js", "Node.js", "MongoDB"],
+    year: "Nov 2026 - Present",
+    role: "IT Officer",
+    company: "DMC Real Estate",
+    description: `Troubleshoot and resolve desktop, Windows and hardware issues, and support staff with their daily IT needs. Diagnose LAN, Ethernet, Wi-Fi and internet problems, configure routers and switches (including TP-Link Archer C86 administration), and support CCTV, NVR and IP camera networks. Install and troubleshoot printers, work with Ethernet and fiber-optic cabling, and keep network documentation and troubleshooting records.`,
+    technologies: ["Windows 10/11", "LAN & Wi-Fi", "Routers & Switches", "CCTV / NVR", "Printers"],
   },
   {
-    year: "2023 - 2024",
-    role: "Intern Developer",
-    company: "Jimma University",
-    description: `Worked on various web development projects, focusing on frontend design and backend integration. Used React.js to build interactive user interfaces and Node.js for server-side logic. Gained hands-on experience working with databases like MongoDB and MySQL.`,
-    technologies: ["JavaScript", "React.js", "Node.js", "MySQL"],
+    year: "Jan 2025 - May 2025",
+    role: "Human Resources Officer",
+    company: "Private Company",
+    description: `Supported recruitment and candidate screening, coordinated interviews and employee onboarding, and maintained employee records and HR documentation.`,
+    technologies: ["Recruitment", "Onboarding", "HR Records"],
   },
   {
-    year: "2022 - 2023",
-    role: "Frontend Developer",
-    company: "Personal Projects",
-    description: `Designed and developed portfolio websites and small-scale web apps using HTML, CSS, and JavaScript. Created responsive layouts and ensured cross-browser compatibility. Leveraged React.js to build interactive components and enhance user experience.`,
-    technologies: ["HTML", "CSS", "JavaScript", "React.js"],
+    year: "Jun 2023 - Sep 2024",
+    role: "IT & Frontend Development Intern",
+    company: "TechStart Solutions",
+    description: `Built responsive web application features with React.js, JavaScript, TypeScript, HTML and CSS. Improved website performance and cross-browser compatibility, collaborated with developers using Git and GitHub, and supported IT operations and technical documentation.`,
+    technologies: ["React.js", "JavaScript", "TypeScript", "Git & GitHub"],
   },
 ];
 
+export const SKILLS = [
+  {
+    category: "IT Support & Infrastructure",
+    items: [
+      "Windows 10/11 Troubleshooting",
+      "Hardware & Software Support",
+      "Help Desk & User Support",
+      "Printer Troubleshooting",
+      "LAN & Ethernet",
+      "Wi-Fi Troubleshooting",
+      "Router & Switch Configuration",
+      "CCTV & NVR Fundamentals",
+      "Network Cabling",
+    ],
+  },
+  {
+    category: "Frontend Development",
+    items: [
+      "React.js",
+      "Next.js",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "Redux",
+      "HTML5 & CSS3",
+      "TailwindCSS",
+      "Framer Motion",
+    ],
+  },
+  {
+    category: "Backend & Database",
+    items: ["Node.js", "Express.js", "MongoDB", "REST APIs"],
+  },
+  {
+    category: "Cybersecurity",
+    items: [
+      "Network Security Fundamentals",
+      "OWASP Top 10",
+      "Threat Analysis",
+      "Secure Coding Practices",
+    ],
+  },
+];
 
 export const PROJECTS = [
   {
-    title: "E-Commerce Website",
+    title: "Full-Stack E-Commerce Platform",
     image: project1,
     description:
-      "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
-    technologies: ["HTML", "CSS", "React", "Node.js", "MongoDB"],
+      "A full-stack e-commerce web application with product listing, a shopping cart and user authentication.",
+    technologies: ["React.js", "Node.js", "MongoDB", "Redux", "TailwindCSS"],
   },
   {
-    title: "Task Management App",
+    title: "Interactive Task Management Dashboard",
     image: project2,
     description:
-      "An application for managing tasks and projects, with features such as task creation, assignment, and progress tracking.",
-    technologies: ["HTML", "CSS", "Angular", "Firebase"],
+      "A dashboard for managing and tracking tasks, with a smooth animated interface.",
+    technologies: ["React.js", "TypeScript", "Framer Motion"],
   },
   {
-    title: "Portfolio Website",
+    title: "Professional Portfolio Website",
     image: project3,
     description:
-      "A personal portfolio website showcasing projects, skills, and contact information.",
-    technologies: ["HTML", "CSS", "React", "Bootstrap"],
-  },
-  {
-    title: "Blogging Platform",
-    image: project4,
-    description:
-      "A platform for creating and publishing blog posts, with features like rich text editing, commenting, and user profiles.",
-    technologies: ["HTML", "CSS", "Vue.js", "Express", "mySQL"],
+      "A personal portfolio website showcasing projects, skills and contact information.",
+    technologies: ["React.js", "Next.js", "TailwindCSS", "Framer Motion"],
   },
 ];
 
 export const CONTACT = {
-  address: " Addis Ababa ",
-  phoneNo: "+251 09-88-47-38-36",
+  address: "Addis Ababa, Ethiopia",
+  phoneNo: "+251 98 847 3836",
   email: "yojo3570@gmail.com",
 };
